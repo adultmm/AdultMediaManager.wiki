@@ -5,8 +5,8 @@
 
 
 # Videos
-* Brazzers Network
-  * Brazzers
+* Brazzers.com Network
+  * Brazzers.com
   * Moms in Control
   * Pornstars Like It Big
   * Big Tits at Work
@@ -146,7 +146,6 @@
 
 * Wankz Network
   * Wankz
-  * 4K Desire
   * All Interracial
   * Bang My Stepmom
   * Big Tits Like Big Dicks
@@ -573,8 +572,9 @@
 * GenderX
 
 
-* Devil's Film
-* Out of the Family
+* Devil's Film Network
+  * Devil's Film
+  * Out of the Family
 
 
 * Rocco Siffredi
@@ -712,7 +712,6 @@
 
 * Bellesa Films Network
   * Bellesa Films
-  * Bellesa
   * Bellesa House
 
 
@@ -852,5 +851,139 @@
 
 
 * Little Asians
+
+
+* Jules Jordan
+
+
+* Manuel Ferrara
+
+
+* The Ass Factory
+
+
+* Sperm Swallowers
+
+
+* GirlGirl
+
+
+* Mylf Network
+  * Mylf
+  * MylfBoss
+  * MylfBlows
+  * Milfty
+  * Got Mylf
+  * Mom Drips
+  * Mylfed
+  * Milf Body
+  * Lone Milf
+  * Full Of JOI
+  * Mylf x Joybear
+  * Mylf x Teamskeet
+  * Mylf x Hussie Pass
+  * Mylf Of The Month
+  * Mylfselects
+  * Mylf x Lady Fyre
+  * Mylf X CamSoda
+  * Mylf X Fucking Awesome
+  * Mylf X James Deen
+  * Mylf X Mindi Mink
+  * Mylf X Owen Gray
+  * Mylf X SpankMonster
+  * StayHomeMilf
+
+
+* Lets Doe It Network
+  * Lets Doe It
+  * The White Boxxx
+  * A Girl Knows
+  * Her Limit
+  * Horny Hostel
+  * xChimera
+  * Scam Angels
+  * Bitches Abroad
+  * Porno Academie
+  * Bums Bus
+  * XXX Shades
+  * Doe Projects
+  * Relaxxxed
+  * Kinky Inlaws
+  * My Naughty Album
+  * Bums Buero
+  * Quest For Orgasm
+  * Bums Besuch
+
+
+* Doe Girls
+
+
+* MamacitaZ Network
+  * MamacitaZ
+  * Carne Del Mercado
+  * Chicas Loca
+  * Tu Venganza
+  * Her Big Ass
+  * Operación Limpieza
+
+
+* Amateur Euro Network
+  * Amateur Euro
+  * La Cochonne
+  * Casting Francais
+  * Las Folladoras
+  * La Novice
+  * Casting Alla Italiana
+  * Hausfrau Ficken
+  * Deutschland Report
+  * Reife Swinger
+  * Scambisti Maturi
+  * Sextape Germany
+  * XXX Omas
+
+
+* Hot Babes Plus
+
+
+* Trans Bella Network
+  * Trans Bella
+  * Trans Taboo
+
+
+* VIP Sex Vault Network
+  * VIP Sex Vault
+  * Los Consoladores
+  * Fucked In Traffic
+  * Exposed Casting
+  * Vip Sex Vault
+  * PornDoe Pedia
+  * Pinup Sex
+
+
+* Dirty Cosplay
+
+
+* House Of Taboo
+
+
+* Hands On Hardcore
+
+
+* 1By-Day
+
+
+* DDF Busty
+
+
+* Euro Girls On Girls
+
+
+* Euro Teen Erotica
+
+
+* Hot Legs and Feet
+
+
+* Only Blow Job
 
 
