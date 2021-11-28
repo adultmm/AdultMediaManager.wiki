@@ -360,7 +360,29 @@
 
 * Dogfart Network Network
   * Dogfart Network
+  * Blacks On Blondes
+  * Cuckold Sessions
+  * Glory Hole
+  * Blacks On Cougars
   * We Fuck Black Girls
+  * Watching My Mom Go Black
+  * Interracial Blowbang
+  * Cum Bang
+  * Interracial Pickups
+  * Watching My Daughter Go Black
+  * Zebra Girls
+  * Gloryhole Initiations
+  * Dogfart Behind The Scenes
+  * Black Meat White Feet
+  * Spring Thomas
+  * Katie Thomas
+  * Ruth Blackwell
+  * Candy Monroe
+  * Wife Writing
+  * Barb Cummings
+  * The Minion
+  * Blacks On Boys
+  * Gloryholes And Handjobs
 
 
 * Czech Amateurs
@@ -535,7 +557,9 @@
 * Wicked
 
 
-* Pure Taboo
+* Pure Taboo Network
+  * Pure Taboo
+  * Under The Bed
 
 
 * Girlfriends Films
@@ -569,12 +593,13 @@
   * 21EroticAnal
 
 
-* GenderX
+* GenderXFilms
 
 
 * Devil's Film Network
   * Devil's Film
   * Out of the Family
+  * Give Me Teens
 
 
 * Rocco Siffredi
@@ -942,9 +967,6 @@
   * XXX Omas
 
 
-* Hot Babes Plus
-
-
 * Trans Bella Network
   * Trans Bella
   * Trans Taboo
@@ -958,32 +980,190 @@
   * Vip Sex Vault
   * PornDoe Pedia
   * Pinup Sex
+  * Hot Babes Plus
 
 
 * Dirty Cosplay
 
 
-* House Of Taboo
+* XEmpire Network
+  * XEmpire
+  * HardX
+  * AllBlackX
+  * EroticaX
+  * DarkX
+  * LesbianX
 
 
-* Hands On Hardcore
+* Tiny4K
 
 
-* 1By-Day
+* Cum4K
 
 
-* DDF Busty
+* Anal4K
 
 
-* Euro Girls On Girls
+* BBC Pie
 
 
-* Euro Teen Erotica
+* GirlCum
 
 
-* Hot Legs and Feet
+* Holed
 
 
-* Only Blow Job
+* Lubed
 
 
+* Nanny Spy
+
+
+* Spy Fam
+
+
+* WetVR
+
+
+* Casting Couch X
+
+
+* Exotic4K
+
+
+* My Very First Time
+
+
+* POVD
+
+
+* Pure Mature
+
+
+* Baeb
+
+
+* Fantasy HD
+
+
+* Passion HD
+
+
+* Porn Pros Network
+  * Porn Pros
+  * 18 Years Old
+  * Real Ex Girlfriends
+  * Massage Creep
+  * Deep Throat Love
+  * Teen BFF
+  * Shady Pi
+  * Cruelty Party
+  * Disgraced 18
+  * Milf Humiliation
+  * Cumshot Surprise
+  * 40oz Bounce
+  * Jurassic Cock
+  * Freaks Of Cock
+  * Euro Humpers
+  * Freaks Of Boobs
+  * Cum Disgrace
+  * Cock Competition
+  * Pimp Parade
+  * Squirt Disgrace
+  * Public Violations
+  * Flexible Positions
+
+
+* Nubiles Porn Network
+  * Nubiles Porn
+  * Step Siblings Caught
+  * Moms Teach Sex
+  * Bad Teens Punished
+  * Princess Cum
+  * Nubiles Unscripted
+  * Nubiles Casting
+  * Petite HD Porn
+  * Driver XXX
+  * Petite Ballerinas Fucked
+  * Teacher Fucks Teens
+  * Bounty Hunter Porn
+  * Daddys Lil Angel
+  * My Family Pies
+  * Detention Girls
+  * Nubiles Entertainment
+  * Family Swap
+  * Nubiles.net
+
+
+* Nubile Films Network
+  * Nubile Films
+  * Hot Crazy Mess
+  * That Sitcom Show
+  * Girls Only Porn
+
+
+* Deep Lush
+
+
+* Bratty Sis
+
+
+* Nubiles Network
+  * Nubiles
+  * Petite HD Porn
+
+
+* Max Hardcode
+
+
+* AnalVids
+
+
+* PornWorld Network
+  * PornWorld
+  * House Of Taboo
+  * Hands On Hardcore
+  * DDF Busty
+  * Euro Girls On Girls
+  * 1By-Day
+  * Euro Teen Erotica
+  * Hot Legs and Feet
+  * Only Blow Job
+  * Sandys Fantasies
+
+
+* BellaPass Network
+  * BellaPass
+  * HD19
+  * Bryci
+  * Katie Banks
+  * Alexis Monroe
+  * Cali Carter
+  * Talia Thepard
+  * Jana Fox
+  * Monroe Lee
+  * Hunter Leigh
+  * Ava Dawn
+  * Bella Next Door
+  * Joe Perv
+  * BellaHD
+
+
+* Tug Pass Network
+  * Tug Pass
+  * Edge Queens
+  * Cum Blast City
+  * MYLKED
+  * Finish Him
+  * Tease POV
+  * Club Tug
+  * Petite 18
+  * Teen Tugs
+  * Mean Massage
+  * See Mom Suck
+  * Ebony Tugs
+  * Over 40 Handjobs
+  * Shady Spa
+
+
+* MYLKED
