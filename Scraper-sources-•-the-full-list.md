@@ -5,8 +5,8 @@
 
 
 # Videos
-* Brazzers.com Network
-  * Brazzers.com
+* Brazzers Network
+  * Brazzers
   * Moms in Control
   * Pornstars Like It Big
   * Big Tits at Work
@@ -655,7 +655,28 @@
   * No Boring
 
 
-* New Sensations
+* New Sensations Network
+  * New Sensations
+  * Family XXX
+  * Hot Wife XXX
+  * The Lesbian Experience
+  * The Tabu Tales
+  * The Romance Series
+  * The Tales From The Edge
+  * Heavy Handfuls
+  * Jizz Bomb
+  * Unlimited Milfs
+  * Four Finger Club
+  * Stretched Out Snatch
+  * POV Fantasy
+  * Club Sadie West
+  * Busty College Coeds
+  * Lil' Latinas
+  * BiggZ
+  * Papa Loads's Blowjob Babes
+  * Butt Divers
+  * Internal Violations
+  * Squirting 101
 
 
 * FakeHub Network
@@ -1114,6 +1135,12 @@
 
 
 * Max Hardcode
+
+
+* Filthy Kings
+
+
+* My Pervy Family
 
 
 * AnalVids
