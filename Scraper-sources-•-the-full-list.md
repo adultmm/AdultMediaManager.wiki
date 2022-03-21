@@ -1,11 +1,17 @@
 # Actress / Actor images
 * The Movie Database (TMDB)
+* Internet Adult Film Database (IAFD)
 
 
 # Movies
 * The Movie Database (TMDB)
 * AdultDVDEmpire
 * Dorcel Vision
+
+
+# Video meta-scrapers
+* ThePornDB (metadataapi.net)
+* Data18
 
 
 # Videos
