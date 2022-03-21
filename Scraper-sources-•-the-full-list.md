@@ -506,6 +506,9 @@
 * Tushy Raw
 
 
+* Slayed
+
+
 * Backroom Casting Couch
 
 
@@ -1150,6 +1153,9 @@
 * AnalVids
 
 
+* Woodman Casting X
+
+
 * PornWorld Network
   * PornWorld
   * House Of Taboo
@@ -1198,3 +1204,85 @@
 
 
 * MYLKED
+
+
+* LegalPorno
+
+
+* Private Network
+  * Private
+  * Anal Introductions
+  * Blacks on Sluts
+  * I Confess Files
+  * Private Fetish
+  * Mission: AssPossible
+  * Private MILFs
+  * Russian Fake Agent
+  * Russian Teen Ass
+  * Sex on the Beach
+  * Private Stars
+  * Tight and Teen
+
+
+* Private Castings
+
+
+* Private Black
+
+
+* Exploited College Girls
+
+
+* Cherry Pimps Network
+  * Cherry Pimps
+  * Wild On Cam
+  * Cherry Spot
+
+
+* TrueAnal
+
+
+* Swallowed
+
+
+* AllAnal
+
+
+* Nympho
+
+
+* AnalOnly
+
+
+* TukTuk Patrol
+
+
+* Fantasy Massage Network
+  * Fantasy Massage
+  * All Girl Massage
+  * Nuru Massage
+  * Soapy Massage
+  * Milking Table
+  * Massage Parlor
+  * Tricky Spa
+  * POV Massage
+
+
+* Jay's POV
+
+
+* X-Art
+
+
+* Hegre.com
+
+
+* FrolicMe
+
+
+* XConfessions
+
+
+* Bang!
+
+
