@@ -6,12 +6,22 @@
 # Movies
 * The Movie Database (TMDB)
 * AdultDVDEmpire
-* Dorcel Vision
+* Dorcel Vision (must be enabled in settings)
+* IAFDMovieScraper (IAFD)
+* GayEroticVideoIndexMovieScraper (must be enabled in settings)
+* JeedooScraper (must be enabled in settings)
+* JAVDatabase 
+* AEBNStraightScraper
+* AEBNGayScraper (must be enabled in settings)
+* GayDVDEmpireScraper (must be enabled in settings)
+* JavGuru
 
 
 # Video meta-scrapers
-* ThePornDB (metadataapi.net)
+* ThePornDB
 * Data18
+* GayEroticVideoIndexVideoMetaScraper
+* IAFDVideoMetaScraper
 
 
 # Videos
@@ -152,6 +162,7 @@
   * Crazy College GFs
   * Horny Birds
   * Lil Humpers
+  * Work Me Harder
 
 
 * Wankz Network
@@ -244,7 +255,7 @@
   * The Training of O
   * The Upper Floor
   * Water Bondage
-  * KinkyBites
+  * Kinky Bites
   * Kink Classics
   * 30 Minutes of Torment
   * Bound Gods
@@ -304,6 +315,7 @@
   * Wasteland
   * Ashley Fires SciFi Dreamgirls
   * CFNM EU
+  * Dungeon Sex
 
 
 * Naughty America Network
@@ -612,7 +624,9 @@
   * Give Me Teens
 
 
-* Rocco Siffredi
+* Rocco Siffredi Network
+  * Rocco Siffredi
+  * Rocco Siffredi Partners
 
 
 * 21 Sextreme Network
@@ -767,11 +781,6 @@
 
 
 * Family Hookups
-
-
-* Bellesa Films Network
-  * Bellesa Films
-  * Bellesa House
 
 
 * Bi Empire
@@ -1026,9 +1035,6 @@
   * Hot Babes Plus
 
 
-* Dirty Cosplay
-
-
 * XEmpire Network
   * XEmpire
   * HardX
@@ -1143,6 +1149,8 @@
   * Bad Teens Punished
   * Bounty Hunter Porn
   * Driver XXX
+  * Cheating Sis
+  * Caught My Coach
   * Nubiles Casting
   * Nubiles.net
 
@@ -1152,6 +1160,7 @@
   * Hot Crazy Mess
   * That Sitcom Show
   * Girls Only Porn
+  * NF Busty
 
 
 * Deep Lush
@@ -1632,58 +1641,6 @@
 * Japan HDV
 
 
-* Pink Visual Pass Network
-  * Pink Visual Pass
-  * Amateur Lust
-  * Asian Parade
-  * Back Seat Bangers
-  * Bang Boat
-  * Black Cocks White Sluts
-  * Boob Exam Scam
-  * Bubble Butts Galore
-  * College Wild Parties
-  * Couples Seduce Teens
-  * Cutest Girls
-  * First Time Swallows
-  * Gang Bang Squad
-  * Her First Anal Sex
-  * Her First Big Cock
-  * Her First DP
-  * Her First Lesbian Sex
-  * Hottest Milfs Ever
-  * Housewife Bangers
-  * Huge Boobs Galore
-  * Insane Cock Brothas
-  * MILF Seeker
-  * Moms Seduce Teens
-  * My Sex Tour
-  * Orgy Sex Parties
-  * Real Girl Striptease
-  * Sexy Solo Sluts
-  * She Got Pimped
-  * She's My Ex
-  * Squirt Hunter
-  * Teen Anal Pounding
-  * Teens For Cash
-  * Tranny Seducers
-  * Wife Switch
-  * Wild Fuck Toys
-  * Adult Behind The Scenes XXX
-  * Ass Gonzo
-  * Blow Job Races
-  * CFNM Max
-  * Cum Challenge
-  * Extreme Alex
-  * Extreme Holly
-  * Extreme Sophia
-  * Gang Bang Junkies
-  * Just Over 18 Gonzo
-  * Lesbian Gonzo
-  * PVGames
-  * Spit Swappers
-  * X-Bang
-
-
 * Penthouse Gold
 
 
@@ -1807,6 +1764,9 @@
 * YourMomDoesPorn
 
 
+* BrokenSluts
+
+
 * AdultPrime Network
   * AdultPrime
   * AdultPrime Originals
@@ -1900,3 +1860,207 @@
   * Bushy Bushy
   * POV This
   * Mother Fucker XXX
+
+
+* Hustler Network
+  * Hustler
+  * Barely Legal
+  * Ass Meat
+  * See My Sex Tapes
+  * Muchas Latinas
+  * Hustlaz
+  * Lesbian Ass
+  * Battle Bang
+  * Fuck Fiesta
+  * VCA Classics
+  * Bossy Milfs
+  * Asian18
+  * Asian Fever
+  * XTSY
+  * Daddy Gets Lucky
+  * Sex See
+  * Too Many Trannies
+  * Hustler's College Girls
+  * Scary Big Dicks
+  * Hustler's Taboo
+  * Watch Real
+  * Hometown Honeys
+  * Hottie Moms
+  * Fucking Hardcore
+  * Hustler HD
+  * Tit World
+  * Sorority Sluts
+  * Sex Circus
+  * Juicy TV
+  * Busty Beauties
+  * Hustler Parodies
+  * Anal Hookers
+  * Pornstar Hardcore
+  * Booty Clap XXX
+  * Beaver Hunt
+  * Hometown Girls
+  * Hustler's Lesbians
+  * Booty Sisters
+
+
+* Barely Legal
+
+
+* Ass Meat
+
+
+* See My Sex Tapes
+
+
+* Muchas Latinas
+
+
+* Hustlaz
+
+
+* Lesbian Ass
+
+
+* Battle Bang
+
+
+* Fuck Fiesta
+
+
+* VCA Classics
+
+
+* Bossy Milfs
+
+
+* Asian18
+
+
+* Asian Fever
+
+
+* XTSY
+
+
+* Daddy Gets Lucky
+
+
+* Sex See
+
+
+* Too Many Trannies
+
+
+* Hustler's College Girls
+
+
+* Scary Big Dicks
+
+
+* Hustler's Taboo
+
+
+* Watch Real
+
+
+* Hometown Honeys
+
+
+* Hottie Moms
+
+
+* Fucking Hardcore
+
+
+* Hustler HD
+
+
+* Tit World
+
+
+* Sorority Sluts
+
+
+* Sex Circus
+
+
+* Juicy TV
+
+
+* Busty Beauties
+
+
+* Hustler Parodies
+
+
+* Anal Hookers
+
+
+* Pornstar Hardcore
+
+
+* Booty Clap XXX
+
+
+* Beaver Hunt
+
+
+* Hometown Girls
+
+
+* Hustler's Lesbians
+
+
+* Booty Sisters
+
+
+* Tough Love X
+
+
+* Ricky's Room
+
+
+* PurgatoryX
+
+
+* EXCOGI Girls
+
+
+* Whorny Films Network
+  * Whorny Films
+  * Feet Delight
+  * Ass Delight
+  * Your Little Slut
+  * Whorny POV
+
+
+* Oopsie
+
+
+* Transfixed
+
+
+* Milfy
+
+
+* TopWebModels Network
+  * TopWebModels
+  * 2 Girls 1 Camera
+  * Big Gulp Girl
+  * Cougar Season
+  * Deepthroat Sirens
+  * Facials Forever
+  * Pounded Petite
+  * She's Brand New!
+  * TWM Classics
+  * TWM Interviews
+  * TWM Porn Vault
+
+
+* Mommy's boy
+
+
+* Bellesa Plus
+
+
+* Bellesa
